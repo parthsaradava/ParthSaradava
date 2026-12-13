@@ -340,7 +340,7 @@ A frontend practice project inspired by the Amazon homepage.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=parthsaradava&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthsaradava&theme=github_dark" width="100%" alt="Contribution Activity"/>
 
 </div>
 
@@ -348,13 +348,15 @@ A frontend practice project inspired by the Amazon homepage.
 
 <!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
+
 ## 🐍 Watch My Contributions
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/parthsaradava/parthsaradava/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/parthsaradava/ParthSaradava/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
+
 
 ---
 
